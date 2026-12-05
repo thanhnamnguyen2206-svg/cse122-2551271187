@@ -52,3 +52,9 @@ p {
         margin: 0 auto 14px;
     }
 }
+
+@media (max-width: 600px) {
+    .banner {
+        height: auto;
+    }
+}

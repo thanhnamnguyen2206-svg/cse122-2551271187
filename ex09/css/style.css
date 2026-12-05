@@ -118,3 +118,8 @@ body {
 .lien-ket a:hover {
   color: #0d3f7a;
 }
+@media (max-width: 700px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+}

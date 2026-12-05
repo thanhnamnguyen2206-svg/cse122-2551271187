@@ -117,3 +117,27 @@ article img {
   font-size: 12px;
   margin: 6px 0 4px;
 }
+@media (max-width: 700px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 0 14px 8px 0;
+  }
+
+  article {
+    grid-template-columns: 1fr;
+  }
+
+  article img {
+    width: 100%;
+    max-width: 280px;
+  }
+}

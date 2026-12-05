@@ -134,3 +134,8 @@ textarea {
 .dong-nut button[type="reset"]:hover {
   background: #cbd5e1;
 }
+@media (max-width: 560px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+  }
+}
