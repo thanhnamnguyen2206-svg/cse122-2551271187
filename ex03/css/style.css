@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+  font-family: "Times New Roman", Times, serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+.bai-viet {
+  width: 820px;
+  max-width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.bai-viet::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.bai-viet h1 {
+  text-align: center;
+  color: #0b3d5c;
+  font-size: 1.9rem;
+  margin-bottom: 22px;
+}
+
+.sapo {
+  background: #0b3d5c;
+  color: #ffffff;
+  font-style: italic;
+  font-weight: bold;
+  padding: 14px 18px;
+  border-radius: 6px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.bai-viet img {
+  float: right;
+  width: 400px;
+  max-width: 45%;
+  margin: 4px 0 12px 22px;
+  border-radius: 8px;
+}
+
+.than-bai {
+  text-align: justify;
+  color: #1d3a4a;
+  font-size: 1.15rem;
+  line-height: 1.65;
+  margin-bottom: 18px;
+}
+
+.than-bai::first-letter {
+  float: left;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #0b3d5c;
+  line-height: 0.85;
+  padding: 0.1rem 0.4rem 0 0;
+}
