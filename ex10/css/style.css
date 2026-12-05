@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #eef1f6;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  padding: 40px 16px;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(15, 118, 110, 0.16);
+}
+
+.the-form header {
+  background: #0f766e;
+  color: #ffffff;
+  padding: 20px 26px;
+}
+
+.the-form header h1 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.the-form header p {
+  font-size: 14px;
+  opacity: 0.92;
+}
+
+form {
+  padding: 24px 26px 28px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.truong {
+  margin-bottom: 16px;
+}
+
+.truong label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  color: #1a202c;
+  background: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid rgba(15, 118, 110, 0.35);
+  border-color: #0f766e;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.dong-dong-y {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 4px 0 20px;
+}
+
+.dong-dong-y input {
+  width: 16px;
+  height: 16px;
+}
+
+.dong-dong-y label {
+  font-size: 15px;
+  color: #334155;
+}
+
+.dong-nut {
+  display: flex;
+  gap: 12px;
+}
+
+.dong-nut button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.dong-nut button[type="submit"] {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.dong-nut button[type="submit"]:hover {
+  background: #0b5d56;
+}
+
+.dong-nut button[type="reset"] {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.dong-nut button[type="reset"]:hover {
+  background: #cbd5e1;
+}
