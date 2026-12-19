@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+.layout-grid {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "sidebar main ads";
+}
+
+.region-banner {
+  grid-area: banner;
+  background-color: #C62828;
+  background-image: url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.banner-logo {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+
+.region-banner h1 {
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-weight: 700;
+}
+
+.region-sidebar {
+  grid-area: sidebar;
+  background: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
+  padding: 14px 0;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-list li a {
+  display: block;
+  padding: 12px 16px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  transition: background-color 0.2s ease;
+}
+
+.menu-list li a:hover,
+.menu-list li a.active {
+  background-color: rgba(0, 0, 0, 0.22);
+  font-weight: 600;
+}
+
+.region-main {
+  grid-area: main;
+  background-color: #ffffff;
+  padding: 22px 24px;
+}
+
+.main-heading {
+  color: #C62828;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.submenu-box {
+  background-color: #FFE082;
+  border-radius: 6px;
+  padding: 10px 16px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #3e2723;
+}
+
+.content-box {
+  background-color: #FFFFFF;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  min-height: 180px;
+}
+
+.center-sample {
+  text-align: center;
+  margin-top: 18px;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.region-ads {
+  grid-area: ads;
+  background-color: #ffffff;
+  border-left: 1px solid #e5e7eb;
+  padding: 14px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+}
+
+.region-ads img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .layout-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "banner"
+      "sidebar"
+      "main"
+      "ads";
+  }
+
+  .region-ads {
+    border-left: none;
+    border-top: 1px solid #e5e7eb;
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .region-ads img {
+    max-width: 180px;
+  }
+}

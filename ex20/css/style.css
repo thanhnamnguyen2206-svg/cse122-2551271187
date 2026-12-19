@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background-color: #0e1318;
+  color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.svg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.stage-wrapper {
+  width: 100%;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.image-frame {
+  width: 100%;
+  max-width: 440px;
+  background-color: #1c2226;
+  border-radius: 12px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.image-frame img {
+  max-width: 240px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+  transition: filter 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
+}
+
+.caption-text {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 700;
+  background: linear-gradient(90deg, #f59e0b, #fde047, #d97706);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.fx-btn {
+  padding: 9px 16px;
+  background-color: #232b30;
+  color: #e5e7eb;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.fx-btn:hover {
+  background-color: #323d45;
+}
+
+.fx-btn.active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* 13 CSS Filter / Transform effects */
+.fx-gray { filter: grayscale(1); }
+.fx-xray { filter: grayscale(1) invert(1); }
+.fx-invert { filter: invert(1); }
+.fx-fliph { transform: scaleX(-1); }
+.fx-flipv { transform: scaleY(-1); }
+.fx-glow { filter: drop-shadow(0 0 14px #fde047) brightness(1.15); }
+.fx-shadow { filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.85)); }
+.fx-boldshadow { filter: drop-shadow(10px 10px 3px rgba(0, 0, 0, 0.95)); }
+.fx-dropshadow { filter: drop-shadow(8px 10px 10px rgba(255, 255, 255, 0.35)); }
+.fx-blur { filter: blur(3px); }
+.fx-wave { filter: url(#waveFilter); }
+.fx-mask { filter: brightness(0) invert(1) opacity(0.75); }
+.fx-alpha { opacity: 0.4; }

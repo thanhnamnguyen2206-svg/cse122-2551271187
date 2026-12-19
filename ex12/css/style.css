@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #f3f6fa;
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+  color: #1f2937;
+}
+
+.container {
+  width: 100%;
+  max-width: 620px;
+}
+
+.calendar-wrapper {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+  padding: 32px 28px;
+  text-align: center;
+}
+
+.calendar-card {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 24px 20px;
+  margin-bottom: 20px;
+}
+
+.cal-year {
+  font-size: 16px;
+  font-weight: 700;
+  color: #C62828;
+  margin-bottom: 4px;
+}
+
+.cal-month {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1565C0;
+  margin-bottom: 8px;
+}
+
+.cal-day {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #C62828;
+  margin-bottom: 8px;
+}
+
+.cal-weekday {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1565C0;
+}
+
+.greeting {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-style: italic;
+  color: #C62828;
+  margin-bottom: 22px;
+}
+
+.calendar-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 16px;
+  align-items: end;
+  border: 2px solid #1565C0;
+  border-radius: 10px;
+  padding: 18px 20px;
+  background-color: #ffffff;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.input-group input {
+  width: 100%;
+  max-width: 100px;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 15px;
+  color: #111827;
+}
+
+.input-group input:focus {
+  outline: 2px solid #1565C0;
+  border-color: #1565C0;
+}
+
+.btn-print {
+  padding: 10px 22px;
+  background-color: #546e7a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-print:hover {
+  background-color: #37474f;
+}
+
+.btn-print:active {
+  transform: scale(0.97);
+}
+
+.error-msg {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #C62828;
+  min-height: 20px;
+}
+
+@media (max-width: 540px) {
+  .calendar-wrapper {
+    padding: 20px 16px;
+  }
+
+  .calendar-form {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .btn-print {
+    grid-column: span 2;
+    width: 100%;
+  }
+
+  .btn-print br {
+    display: none;
+  }
+}
