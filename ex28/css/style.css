@@ -1,0 +1,14 @@
+.slide-img {
+  height: 340px;
+  object-fit: cover;
+}
+
+.caption-glass {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 576px) {
+  .slide-img {
+    height: 220px;
+  }
+}
